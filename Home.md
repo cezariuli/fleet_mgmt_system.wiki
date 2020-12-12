@@ -1,10 +1,12 @@
 Welcome to the fleet_mgmt_system wiki!
 
-Start/Stop Tomcat:
-$CATALINA_HOME/bin/startup.sh
-$CATALINA_HOME/bin/shutdown.sh
+### Tips
+Start/Stop Tomcat: <br>
+
+`$CATALINA_HOME/bin/startup.sh`<br>
+`$CATALINA_HOME/bin/shutdown.sh`<br>
 
 
-Start/Stop DB:
-sudo systemctl start postgresql@12-main
-sudo systemctl stop postgresql@12-main
+Start/Stop DB:<br>
+`sudo systemctl start postgresql@12-main`<br>
+`sudo systemctl stop postgresql@12-main`<br>
